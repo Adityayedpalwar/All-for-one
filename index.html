@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="container">
+        <div class="logo">PORTFOLIO</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#contact">Contacts</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="about">
+    <h1>
+        I’m a versatile creator focused on video editing, motion design,
+        and clean visual storytelling.
+    </h1>
+    <a href="#portfolio" class="btn">My Work</a>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="portfolio">
+    <h2>My Work</h2>
+
+    <!-- FILTER BUTTONS -->
+    <div class="filter-buttons">
+        <button onclick="filterSelection('all')">All</button>
+        <button onclick="filterSelection('photography')">Photography</button>
+        <button onclick="filterSelection('posters')">Posters</button>
+        <button onclick="filterSelection('edits')">Edits</button>
+        <button onclick="filterSelection('others')">Others</button>
+    </div>
+
+    <!-- GRID -->
+    <div class="portfolio-grid">
+
+        <div class="portfolio-item photography">
+            <img src="img1.png">
+            <h3>Photography</h3>
+        </div>
+
+        <div class="portfolio-item posters">
+            <img src="p0.png">
+            <h3>Posters</h3>
+        </div>
+
+        <div class="portfolio-item edits">
+            <video src="V1.mp4" controls></video>
+            <h3>Edits</h3>
+        </div>
+
+        <div class="portfolio-item others">
+            <img src="p2.png">
+            <h3>Others</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+    <a href="https://instagram.com/your1" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://instagram.com/your2" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://t.me/yourchannel" target="_blank">
+        <i class="fa-brands fa-telegram"></i>
+    </a>
+
+    <a href="mailto:yourmail@gmail.com">
+        <i class="fa-solid fa-envelope"></i>
+    </a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
